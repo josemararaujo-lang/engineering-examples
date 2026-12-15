@@ -18,3 +18,7 @@ Cada arquivo roda sozinho. Execute `node nome-do-arquivo.js` e compare a saída 
 | pontuacao-e-conquistas.js | Repita a conclusão. | A duplicate event pays no bonus. |
 
 Todos os cenários são fictícios. O estado é local e se perde quando o processo termina. Os exemplos isolam decisões de projeto e não incluem serviços de produção.
+
+## License / Licença
+
+[MIT](LICENSE) · Copyright (c) 2026 Josemar Araújo
